@@ -1,0 +1,10 @@
+{
+  "version": "0.1.31",
+  "pub_date": "2026-12-18T19:23:14Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUXNEaEVrb0FaaDJkMi9kaE53V0xTd0p2bWNYelJQQmc5VThYRFlveTBNOVB2RVBIenZUa2h4bEkvZXBPL1ZTSFE2UjFvc3ZjY0o0RmNERWVOamxhU2ZubkI5U2dhL3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIwNDE0CWZpbGU6SG91c2UzRF8wLjEuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zMQp1eHk1UkFxVUh4QTlqbUpFY2h4WmkvQ1VOa09kdzU3OTNwaEE4T1VkVFdWWU04bDRDbU5nQ2ZGZXU4UGtBZ2RQdTNQR3NCcVAzWmtLM1NpNlMzdnZCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/jose-tissei/house3d-releases/main/House3D_0.1.31_x64-setup.exe"
+    }
+  }
+}
